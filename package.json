@@ -1,0 +1,49 @@
+{
+  "name": "@reachdog/mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "reachdog-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "ajv": "^8.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3"
+  },
+  "description": "Product, catalog, market research and content tools for the Reach Dog API.",
+  "license": "MIT",
+  "mcpName": "io.github.reachdog/reachdog-mcp",
+  "homepage": "https://reach.dog/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/reachdog/reachdog-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/reachdog/reachdog-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "commerce",
+    "catalog",
+    "reachdog"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
